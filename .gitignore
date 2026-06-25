@@ -1,0 +1,31 @@
+# Vivado generated outputs
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Vivado logs and journals
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.backup.jou
+*.backup.log
+
+# Generated hardware artifacts
+*.bit
+*.bin
+*.ltx
+*.mcs
+*.dcp
+*.rpt
+*.rpx
+
+# Local tool/runtime state
+.omx/
+.agents/
+.codex/
